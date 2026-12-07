@@ -1,12 +1,9 @@
-# FlowPlayer-support
-Official support and privacy policy for FlowPlayer.
+# 하나 플레이어 · Hana Player
 
-## FlowPlayer support / 고객 지원
-
-Public website files for the FlowPlayer Safari video extension. This repository contains only support and privacy pages, not the extension source code.
+Official support and privacy policy for the Hana Player Safari video extension.
 
 - [Support / 사용자 지원](support.html)
 - [Privacy policy / 개인정보 처리방침](privacy.html)
 - Contact / 문의: xkdi12121@naver.com
 
-The pages describe the development version; native iOS validation is pending. GitHub Pages must be enabled and the actual public HTTPS links verified before App Store submission.
+Public display name: 하나 플레이어 (Korean), Hana Player (global). The existing repository name and GitHub Pages URL are retained to keep links stable. Only public support and privacy pages are included; the extension source is private. Native iOS validation and App Store submission are pending.
