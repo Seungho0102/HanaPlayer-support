@@ -1,15 +1,11 @@
-# 하나 플레이어 · Hana Player
+# 하나 플레이어 · Hana Player support
 
-Official support and privacy policy for the Hana Player Safari video extension.
+Official pre-release user support and privacy information.
 
-- [Support / 사용자 지원](support.html)
-- [Privacy policy / 개인정보 처리방침](privacy.html)
-- Contact / 문의: xkdi12121@naver.com
+- [Support / 고객지원](https://seungho0102.github.io/HanaPlayer-support/support.html)
+- [Privacy / 개인정보 처리방침](https://seungho0102.github.io/HanaPlayer-support/privacy.html)
+- [Test video / 영상 테스트](https://seungho0102.github.io/HanaPlayer-support/review-demo/)
+- [Privacy choices](https://seungho0102.github.io/HanaPlayer-support/privacy.html#choices)
+- Contact: xkdi12121@naver.com
 
-Public display name: 하나 플레이어 (Korean), Hana Player (global). The public repository and website use the HanaPlayer-support name.
-
-- Official website: https://seungho0102.github.io/HanaPlayer-support/
-- Privacy policy: https://seungho0102.github.io/HanaPlayer-support/privacy.html
-- Support: https://seungho0102.github.io/HanaPlayer-support/support.html
-
-The previous website path is retired; use these verified public URLs. Only public support and privacy pages are included; the extension source is private. Native iOS validation and App Store submission are pending.
+Static bilingual pages and original synthetic 24-second H.264/AAC media with two WebVTT caption tracks. No extension script injection, third-party footage, custom analytics, forms or private project source. The privacy notice separately describes GitHub Pages security logs. Final native-device validation, operator details and App Store availability remain pending.
