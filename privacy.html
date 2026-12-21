@@ -17,9 +17,9 @@ h1,h2,h3{text-wrap:balance}
 <div class="wrap">
 <div class="brand"><span class="symbol" aria-hidden="true"></span>하나 플레이어 · <span lang="en">Hana Player</span>
 </div>
-<p class="eyebrow" lang="en">Hana Player 1.0–1.1 · Safari Web Extension v0.9.2</p>
+<p class="eyebrow" lang="en">Hana Player · Safari</p>
 <h1>개인정보 처리방침 / <span lang="en">Privacy Policy</span></h1>
-<nav aria-label="언어 및 페이지"><a href="index.html">홈</a><a href="ja/privacy.html" lang="ja">日本語</a><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="support.html">고객지원</a><a href="support.html#en" lang="en">Support</a>
+<nav aria-label="언어 및 페이지"><a href="index.html">홈</a><a href="#ja-12" lang="ja">日本語</a><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="support.html">고객지원</a><a href="support.html#en" lang="en">Support</a>
 </nav>
 </div>
 </header>
@@ -28,7 +28,10 @@ h1,h2,h3{text-wrap:balance}
 <p>하나 플레이어는 가입이나 개인정보 입력 없이 사용할 수 있습니다. 개발자는 영상이나 시청 기록을 수집하지 않습니다.</p>
 <section class="panel">
 <h2 id="choices">Safari에서 영상 보기</h2>
-<p>1.1에서는 Safari 메뉴에서 하나 플레이어를 열면 현재 탭의 영상에 조작부가 표시됩니다. 이전 버전은 Safari에서 허용한 사이트에서 자동으로 시작할 수 있습니다. 확장은 Safari 설정에서 언제든 끌 수 있습니다.</p>
+<p>1.1부터 Safari 메뉴에서 하나 플레이어를 열면 현재 탭의 영상에 조작부가 표시됩니다. 이전 버전은 Safari에서 허용한 사이트에서 자동으로 시작할 수 있습니다. 확장은 Safari 설정에서 언제든 끌 수 있습니다.</p>
+<p>1.2부터 외부 플레이어 연결은 선택 사항입니다. ‘영상 찾기’로 화면에 보이는 플레이어의 도메인을 확인하고 ‘허용하고 연결’을 누르면 Safari에 그 도메인만 요청합니다. 하나는 도메인을 기기에서만 확인하며, 개발자에게 보내거나 별도 목록으로 저장하지 않습니다.</p>
+<p>기본 사용 설정을 켜고 하나를 열면 현재 탭에서 이미 허용한 외부 플레이어에 자동으로 연결될 수 있습니다. 영상이 여러 개면 기기에서 재생 상태를 확인해 재생 중인 영상을 우선합니다. 이 과정에서 새로운 사이트 권한을 요청하거나 영상을 자동으로 재생하지 않습니다.</p>
+<p>Safari는 선택한 기간 동안 사이트 권한을 유지할 수 있습니다. Safari 17 이상에서는 다른 프로필과 개인정보 보호 브라우징에도 사이트 허용이 적용됩니다. ‘영상 찾기’의 ‘허용 해제’ 또는 Safari 설정에서 철회할 수 있습니다. 하나의 설정 초기화와 Safari의 권한 관리는 별개입니다.</p>
 <p>재생 위치와 제스처는 페이지 안에서 처리합니다. 선택한 언어와 재생 설정은 기기에 저장하며, 확장 메뉴에서 설정을 초기화할 수 있습니다. 방문 주소는 저장하지 않습니다.</p>
 <p>페이지 진단은 현재 영상의 재생 상태를 보여 줍니다. ‘진단 결과 복사’를 누르면 확장 버전과 상태 문구가 클립보드에 복사됩니다.</p>
 </section>
@@ -51,7 +54,10 @@ h1,h2,h3{text-wrap:balance}
 <p>You can use Hana Player without signing up or entering personal information. The developer does not collect your videos or viewing history.</p>
 <section class="panel">
 <h2 id="choices-en">Watching in Safari</h2>
-<p>In version 1.1, open Hana Player from Safari’s page menu to show controls for videos in the current tab. Earlier versions can start automatically on sites you allow. You can turn off the extension in Safari settings at any time.</p>
+<p>Starting with version 1.1, open Hana Player from Safari’s page menu to show controls for videos in the current tab. Earlier versions can start automatically on sites you allow. You can turn off the extension in Safari settings at any time.</p>
+<p>Starting with version 1.2, you can optionally connect embedded players. Find videos shows the domain of a visible embedded player. When you choose Allow and connect, Hana asks Safari for that domain only. Hana checks the domain on your device and does not send it to the developer or save a list of sites.</p>
+<p>With “Use Hana by default” on, opening Hana can connect to previously allowed players in the current tab. When several videos are visible, Hana checks playback on your device to prioritize a playing video. This check does not request new permissions or start playback.</p>
+<p>Safari may keep the permission for the period you select. In Safari 17 and later, site access also applies across profiles and Private Browsing. To revoke it, choose Remove access under Find videos or use Safari settings. Resetting Hana preferences does not reset Safari permissions.</p>
 <p>Playback position and gestures are processed within the page. Your language and playback preferences stay on your device. You can reset extension preferences from its menu. The extension does not save the addresses you visit.</p>
 <p>Page diagnostics show the video’s playback status. Choosing Copy diagnostic result copies the extension version and status message to your clipboard.</p>
 </section>
@@ -70,8 +76,14 @@ h1,h2,h3{text-wrap:balance}
 <p><a href="support.html#en">Support</a></p>
 </section>
 </article>
+<article id="ja-12" class="panel" lang="ja" tabindex="-1" aria-label="日本語">
+<h2>バージョン1.2の埋め込みプレーヤーについて</h2>
+<p>接続は任意です。「動画を探す」でドメインを確認し、「許可して接続」を選ぶと、そのドメインだけにアクセスを求めます。Safari 17以降では、この許可はほかのプロファイルやプライベートブラウズにも適用されます。「許可を取り消す」またはSafariの設定から解除できます。</p>
+<p>「Hana専用モード」がオンの場合、現在のタブでHanaを開くと、許可済みのプレーヤーに自動で接続することがあります。再生状態とドメインは端末上で確認し、開発者に送信しません。訪問先の一覧も保存しません。</p>
+<p><a href="ja/privacy.html">プライバシーポリシー</a> · <a href="support.html#ja-12">使い方</a></p>
+</article>
 </main>
 <footer class="wrap">
-<p>시행일 / <span lang="en">Effective date</span> · 2026-12-11</p></footer>
+<p>시행일 / <span lang="en">Effective date</span> · 2026-12-11<br>최종 수정 / <span lang="en">Last updated</span> · 2026-12-21</p></footer>
 </body>
 </html>
